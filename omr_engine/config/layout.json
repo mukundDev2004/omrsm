@@ -1,0 +1,30 @@
+{
+    "roll_number": {
+        "x": 50,
+        "y": 50,
+        "w": 300,
+        "h": 600
+    },
+    "question_paper_code": {
+        "x": 400,
+        "y": 50,
+        "w": 300,
+        "h": 600
+    },
+    "answers": {
+        "start_x": 91,
+        "start_y": 465,
+        "row_gap": 32,
+        "col_gap": 32,
+        "box_size": 24,
+        "threshold": 0.25,
+        "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+        ],
+        "questions": 100
+    }
+}

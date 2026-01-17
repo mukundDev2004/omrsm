@@ -1,0 +1,8 @@
+opencv-python-headless
+numpy
+pdf2image
+paddlepaddle
+paddleocr
+scikit-image
+scikit-learn
+shapely

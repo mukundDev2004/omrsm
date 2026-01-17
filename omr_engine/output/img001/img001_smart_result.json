@@ -1,0 +1,421 @@
+{
+  "sheet_id": "img001.jpg",
+  "metadata": {
+    "roll_number": "1234",
+    "paper_code": "16924",
+    "series": {
+      "value": "A"
+    }
+  },
+  "answers": {
+    "1": {
+      "value": "a",
+      "error": null
+    },
+    "2": {
+      "value": "b",
+      "error": null
+    },
+    "3": {
+      "value": "c",
+      "error": null
+    },
+    "4": {
+      "value": "c",
+      "error": null
+    },
+    "5": {
+      "value": "d",
+      "error": null
+    },
+    "6": {
+      "value": "d",
+      "error": null
+    },
+    "7": {
+      "value": "b",
+      "error": null
+    },
+    "8": {
+      "value": null,
+      "error": "multiple_marks"
+    },
+    "9": {
+      "value": "b",
+      "error": null
+    },
+    "10": {
+      "value": "b",
+      "error": null
+    },
+    "11": {
+      "value": "c",
+      "error": null
+    },
+    "12": {
+      "value": null,
+      "error": "empty"
+    },
+    "13": {
+      "value": null,
+      "error": "empty"
+    },
+    "14": {
+      "value": "c",
+      "error": null
+    },
+    "15": {
+      "value": null,
+      "error": "multiple_marks"
+    },
+    "16": {
+      "value": null,
+      "error": "empty"
+    },
+    "17": {
+      "value": "d",
+      "error": null
+    },
+    "18": {
+      "value": null,
+      "error": "empty"
+    },
+    "19": {
+      "value": "c",
+      "error": null
+    },
+    "20": {
+      "value": null,
+      "error": "empty"
+    },
+    "21": {
+      "value": null,
+      "error": "empty"
+    },
+    "22": {
+      "value": "c",
+      "error": null
+    },
+    "23": {
+      "value": null,
+      "error": "empty"
+    },
+    "24": {
+      "value": null,
+      "error": "empty"
+    },
+    "25": {
+      "value": null,
+      "error": "empty"
+    },
+    "26": {
+      "value": null,
+      "error": "empty"
+    },
+    "27": {
+      "value": null,
+      "error": "empty"
+    },
+    "28": {
+      "value": "a",
+      "error": null
+    },
+    "29": {
+      "value": null,
+      "error": "empty"
+    },
+    "30": {
+      "value": "b",
+      "error": null
+    },
+    "31": {
+      "value": null,
+      "error": "empty"
+    },
+    "32": {
+      "value": "c",
+      "error": null
+    },
+    "33": {
+      "value": "e",
+      "error": null
+    },
+    "34": {
+      "value": null,
+      "error": "empty"
+    },
+    "35": {
+      "value": "b",
+      "error": null
+    },
+    "36": {
+      "value": null,
+      "error": "empty"
+    },
+    "37": {
+      "value": null,
+      "error": "empty"
+    },
+    "38": {
+      "value": null,
+      "error": "empty"
+    },
+    "39": {
+      "value": null,
+      "error": "empty"
+    },
+    "40": {
+      "value": null,
+      "error": "empty"
+    },
+    "41": {
+      "value": null,
+      "error": "empty"
+    },
+    "42": {
+      "value": null,
+      "error": "empty"
+    },
+    "43": {
+      "value": null,
+      "error": "empty"
+    },
+    "44": {
+      "value": null,
+      "error": "empty"
+    },
+    "45": {
+      "value": null,
+      "error": "empty"
+    },
+    "46": {
+      "value": null,
+      "error": "empty"
+    },
+    "47": {
+      "value": null,
+      "error": "empty"
+    },
+    "48": {
+      "value": null,
+      "error": "empty"
+    },
+    "49": {
+      "value": null,
+      "error": "empty"
+    },
+    "50": {
+      "value": null,
+      "error": "empty"
+    },
+    "51": {
+      "value": null,
+      "error": "empty"
+    },
+    "52": {
+      "value": null,
+      "error": "empty"
+    },
+    "53": {
+      "value": null,
+      "error": "empty"
+    },
+    "54": {
+      "value": "e",
+      "error": null
+    },
+    "55": {
+      "value": null,
+      "error": "empty"
+    },
+    "56": {
+      "value": null,
+      "error": "empty"
+    },
+    "57": {
+      "value": null,
+      "error": "empty"
+    },
+    "58": {
+      "value": null,
+      "error": "empty"
+    },
+    "59": {
+      "value": null,
+      "error": "empty"
+    },
+    "60": {
+      "value": "a",
+      "error": null
+    },
+    "61": {
+      "value": null,
+      "error": "empty"
+    },
+    "62": {
+      "value": null,
+      "error": "empty"
+    },
+    "63": {
+      "value": "e",
+      "error": null
+    },
+    "64": {
+      "value": null,
+      "error": "empty"
+    },
+    "65": {
+      "value": null,
+      "error": "empty"
+    },
+    "66": {
+      "value": "c",
+      "error": null
+    },
+    "67": {
+      "value": null,
+      "error": "empty"
+    },
+    "68": {
+      "value": null,
+      "error": "empty"
+    },
+    "69": {
+      "value": null,
+      "error": "empty"
+    },
+    "70": {
+      "value": null,
+      "error": "empty"
+    },
+    "71": {
+      "value": null,
+      "error": "empty"
+    },
+    "72": {
+      "value": null,
+      "error": "empty"
+    },
+    "73": {
+      "value": null,
+      "error": "empty"
+    },
+    "74": {
+      "value": "b",
+      "error": null
+    },
+    "75": {
+      "value": null,
+      "error": "empty"
+    },
+    "76": {
+      "value": "c",
+      "error": null
+    },
+    "77": {
+      "value": null,
+      "error": "empty"
+    },
+    "78": {
+      "value": "d",
+      "error": null
+    },
+    "79": {
+      "value": null,
+      "error": "empty"
+    },
+    "80": {
+      "value": null,
+      "error": "empty"
+    },
+    "81": {
+      "value": "a",
+      "error": null
+    },
+    "82": {
+      "value": null,
+      "error": "empty"
+    },
+    "83": {
+      "value": null,
+      "error": "empty"
+    },
+    "84": {
+      "value": "e",
+      "error": null
+    },
+    "85": {
+      "value": null,
+      "error": "empty"
+    },
+    "86": {
+      "value": null,
+      "error": "empty"
+    },
+    "87": {
+      "value": null,
+      "error": "empty"
+    },
+    "88": {
+      "value": null,
+      "error": "empty"
+    },
+    "89": {
+      "value": null,
+      "error": "empty"
+    },
+    "90": {
+      "value": null,
+      "error": "empty"
+    },
+    "91": {
+      "value": null,
+      "error": "empty"
+    },
+    "92": {
+      "value": null,
+      "error": "empty"
+    },
+    "93": {
+      "value": null,
+      "error": "empty"
+    },
+    "94": {
+      "value": null,
+      "error": "empty"
+    },
+    "95": {
+      "value": null,
+      "error": "empty"
+    },
+    "96": {
+      "value": "b",
+      "error": null
+    },
+    "97": {
+      "value": null,
+      "error": "empty"
+    },
+    "98": {
+      "value": null,
+      "error": "empty"
+    },
+    "99": {
+      "value": null,
+      "error": "empty"
+    },
+    "100": {
+      "value": null,
+      "error": "empty"
+    }
+  },
+  "topology_stats": {
+    "bubbles_found": 204,
+    "columns_detected": 7
+  },
+  "debug_artifacts": [
+    "/home/mukund/Projects/imageToText/omrsm/omr_engine/output/img001/img001.jpg_zone_answers.png",
+    "/home/mukund/Projects/imageToText/omrsm/omr_engine/output/img001/img001.jpg_debug_meta.png",
+    "/home/mukund/Projects/imageToText/omrsm/omr_engine/output/img001/img001.jpg_debug_answers.png"
+  ]
+}
